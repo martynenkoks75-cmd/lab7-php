@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet" xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet">
+<Worksheet ss:Name="Группа"><Table>
+<Row><Cell><Data ss:Type="String">№</Data></Cell><Cell><Data ss:Type="String">ФИО</Data></Cell><Cell><Data ss:Type="String">Группа</Data></Cell></Row>
+<Row><Cell><Data ss:Type="String">1</Data></Cell><Cell><Data ss:Type="String">Бондаренко Ксения Константиновна</Data></Cell><Cell><Data ss:Type="String">Учебная</Data></Cell></Row>
+<Row><Cell><Data ss:Type="String">2</Data></Cell><Cell><Data ss:Type="String">Иванов Артём Сергеевич</Data></Cell><Cell><Data ss:Type="String">Учебная</Data></Cell></Row>
+<Row><Cell><Data ss:Type="String">3</Data></Cell><Cell><Data ss:Type="String">Петрова Анна Олеговна</Data></Cell><Cell><Data ss:Type="String">Учебная</Data></Cell></Row>
+<Row><Cell><Data ss:Type="String">4</Data></Cell><Cell><Data ss:Type="String">Смирнов Денис Павлович</Data></Cell><Cell><Data ss:Type="String">Учебная</Data></Cell></Row>
+<Row><Cell><Data ss:Type="String">5</Data></Cell><Cell><Data ss:Type="String">Волкова Мария Игоревна</Data></Cell><Cell><Data ss:Type="String">Учебная</Data></Cell></Row>
+</Table></Worksheet></Workbook>
